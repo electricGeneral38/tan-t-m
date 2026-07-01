@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gastronomi / Ne Yenir? - Kayseri Şehir Rehberi</title>
+    <meta name="description" content="Kayseri Mantısı, Pastırma, Sucuk, Yağlama ve Pöç gibi meşhur Kayseri lezzetlerinin tarifleri ve köklü tarihçelerini inceleyin." />
+    
+    <!-- Özel CSS Dosyamız (Vanilla CSS) -->
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+    <div class="site-wrapper">
+        <!-- Başlık ve Menü Alanı (Header & Navigation) -->
+        <header class="main-header">
+            <nav class="nav-container">
+                <div class="logo">
+                    <a href="index.html">
+                        <span class="logo-icon">🏔️</span>
+                        <span>Kayseri Şehir Rehberi</span>
+                    </a>
+                </div>
+                
+                <!-- Mobil Menü Butonu -->
+                <button class="mobile-menu-btn" aria-label="Menüyü Aç/Kapat">☰</button>
+
+                <!-- Menü Linkleri -->
+                <ul class="nav-links">
+                    <li>
+                        <a href="index.html">Ana Sayfa</a>
+                    </li>
+                    <li>
+                        <a href="gezilecek-yerler.html">Gezilecek Yerler</a>
+                    </li>
+                    <li>
+                        <a href="gastronomi.html" class="active">Gastronomi / Ne Yenir?</a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- Ana İçerik Alanı -->
+        <main role="main">
+            <!-- Başlık Bölümü -->
+            <section class="section-title-wrapper">
+                <span class="section-tag">Kayseri Lezzet Durakları</span>
+                <h1 class="section-title">Ne Yenir? Gastronomi</h1>
+            </section>
+
+            <!-- Gastronomi Yemek Kartları Izgarası (Grid) -->
+            <section class="gastronomy-grid">
+                <!-- Kayseri Mantısı -->
+                <div class="food-card">
+                    <div class="food-img-wrapper">
+                        <img class="food-img" src="https://images.unsplash.com/photo-1616645258469-ec681c17f3ee?auto=format&fit=crop&w=800&q=80" alt="Kayseri Mantısı" loading="lazy" />
+                    </div>
+                    <div class="food-info">
+                        <h3 class="food-title">Kayseri Mantısı</h3>
+                        <p class="food-desc">Bir kaşığa 40 tane sığmasıyla ünlü, sarımsaklı yoğurt ve salçalı sos eşliğinde servis edilen geleneksel hamur işi.</p>
+                        <div class="food-action">
+                            <button class="food-btn food-btn-recipe" 
+                                    data-name="Kayseri Mantısı" 
+                                    data-image="https://images.unsplash.com/photo-1616645258469-ec681c17f3ee?auto=format&fit=crop&w=800&q=80" 
+                                    data-mode="recipe" 
+                                    data-content="Un, su, tuz ve yumurta ile sert bir hamur yoğrulur. İç harcı için kıyma, ince doğranmış soğan, tuz, karabiber ve pul biber karıştırılır. Hamur incecik açılıp minik kareler halinde kesilir. Karelerin ortasına harç konularak dört köşesinden büzülüp kapatılır. Kaynayan suda pişirildikten sonra sarımsaklı yoğurt, kızdırılmış tereyağı, nane ve sumakla servis edilir.">
+                                Tarifi Gör
+                            </button>
+                            <button class="food-btn food-btn-history" 
+                                    data-name="Kayseri Mantısı" 
+                                    data-image="https://images.unsplash.com/photo-1616645258469-ec681c17f3ee?auto=format&fit=crop&w=800&q=80" 
+                                    data-mode="history" 
+                                    data-content="Kayseri mantısının geçmişi Orta Asya'dan Anadolu'ya göç eden Türklere kadar uzanır. Kayseri kültüründe özellikle gelinlerin maharetini ölçmek amacıyla mantı tanelerinin olabildiğince küçük kapatılması gelenek haline gelmiştir.">
+                                Tarihçesi
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kayseri Pastırması -->
+                <div class="food-card">
+                    <div class="food-img-wrapper">
+                        <img class="food-img" src="https://images.unsplash.com/photo-1608228079906-4a34780e87f4?auto=format&fit=crop&w=800&q=80" alt="Kayseri Pastırması" loading="lazy" />
+                    </div>
+                    <div class="food-info">
+                        <h3 class="food-title">Kayseri Pastırması</h3>
+                        <p class="food-desc">Kayseri'nin kuru ve rüzgarlı havasında kurutulan, özel çemen kaplamasıyla eşsizleşen dünyaca ünlü kurutulmuş et lezzeti.</p>
+                        <div class="food-action">
+                            <button class="food-btn food-btn-recipe" 
+                                    data-name="Kayseri Pastırması" 
+                                    data-image="https://images.unsplash.com/photo-1608228079906-4a34780e87f4?auto=format&fit=crop&w=800&q=80" 
+                                    data-mode="recipe" 
+                                    data-content="Özenle seçilmiş sığır bonfile veya kontrfile etleri dilimlenip derin tuzlama işleminden geçirilir. Tuzlanan etler yıkanır ve üzerindeki fazla suyu atmaları için ağırlıklar altında preslenir. Ardından Erciyes'in esintili havasında kurutulur. Son aşamada çemen otu, sarımsak, kırmızı biber ve baharatlardan oluşan özel çemen hamuruyla kaplanıp olgunlaştırılır.">
+                                Tarifi Gör
+                            </button>
+                            <button class="food-btn food-btn-history" 
+                                    data-name="Kayseri Pastırması" 
+                                    data-image="https://images.unsplash.com/photo-1608228079906-4a34780e87f4?auto=format&fit=crop&w=800&q=80" 
+                                    data-mode="history" 
+                                    data-content="Pastırma, Orta Asya Hun ve Oğuz Türklerinin savaşa giderken yanlarında taşıdıkları etleri eyerlerin altına yerleştirip sıkıştırarak kurutmalarıyla doğmuştur. Kayseri, Erciyes'ten esen kuru rüzgarları ve çemen otunun kalitesiyle bu lezzetin merkezi olmuştur.">
+                                Tarihçesi
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kayseri Sucuğu -->
+                <div class="food-card">
+                    <div class="food-img-wrapper">
+                        <img class="food-img" src="https://images.unsplash.com/photo-1534177616072-ef7fc12a4de2?auto=format&fit=crop&w=800&q=80" alt="Kayseri Sucuğu" loading="lazy" />
+                    </div>
+                    <div class="food-info">
+                        <h3 class="food-title">Kayseri Sucuğu</h3>
+                        <p class="food-desc">Kendine has baharatları, sarımsağı ve fermantasyon süreciyle hazırlanan, Kayseri kahvaltılarının baş tacı.</p>
+                        <div class="food-action">
+                            <button class="food-btn food-btn-recipe" 
+                                    data-name="Kayseri Sucuğu" 
+                                    data-image="https://images.unsplash.com/photo-1534177616072-ef7fc12a4de2?auto=format&fit=crop&w=800&q=80" 
+                                    data-mode="recipe" 
+                                    data-content="Orta yağlı kıyma et; sarımsak, kimyon, kırmızı toz biber, karabiber, yenibahar ve tuz ile karıştırılarak uzun süre yoğrulur. Hazırlanan sucuk harcı dinlendirildikten sonra temizlenmiş doğal bağırsaklara doldurulur. Bağırsaklar uçlarından bağlanarak asılır ve serin, rüzgarlı bir ortamda fermente olup kurumaya bırakılır.">
+                                Tarifi Gör
+                            </button>
+                            <button class="food-btn food-btn-history" 
+                                    data-name="Kayseri Sucuğu" 
+                                    data-image="https://images.unsplash.com/photo-1534177616072-ef7fc12a4de2?auto=format&fit=crop&w=800&q=80" 
+                                    data-mode="history" 
+                                    data-content="Sucuk da pastırma gibi etin saklanabilmesi amacıyla binlerce yıl önce Türkler tarafından geliştirilen bir fermente et ürünüdir. Kayseri'nin iklim şartları ve baharat çeşitliliği sucuğu buraya özgü kılmıştır.">
+                                Tarihçesi
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Yağlama -->
+                <div class="food-card">
+                    <div class="food-img-wrapper">
+                        <img class="food-img" src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80" alt="Yağlama (Şebit)" loading="lazy" />
+                    </div>
+                    <div class="food-info">
+                        <h3 class="food-title">Yağlama (Şebit)</h3>
+                        <p class="food-desc">İncecik açılmış mayalı şebit ekmeklerinin arasına kıymalı ve domatesli sos sürülerek kat kat dizilmesiyle oluşan enfes lezzet.</p>
+                        <div class="food-action">
+                            <button class="food-btn food-btn-recipe" 
+                                    data-name="Yağlama (Şebit)" 
+                                    data-image="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80" 
+                                    data-mode="recipe" 
+                                    data-content="Un, su, maya ve tuzla yumuşak bir hamur yoğrulur ve bezelere ayrılıp ince yufkalar (şebit) halinde açılıp sacda pişirilir. Diğer yanda kıyma, ince doğranmış soğan, yeşil biber, domates salçası, tereyağı, sıvı yağ, su ve baharatlarla sulu kıymalı bir harç pişirilir. Her bir şebit katının arasına bu sıcak kıymalı harçtan bolca sürülerek 10-12 kat üst üste dizilir. Dilimlenerek sarımsaklı yoğurt ile servis edilir.">
+                                Tarifi Gör
+                            </button>
+                            <button class="food-btn food-btn-history" 
+                                    data-name="Yağlama (Şebit)" 
+                                    data-image="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80" 
+                                    data-mode="history" 
+                                    data-content="Kayseri mutfağının en köklü ve en çok sevilen sıcak hamur işlerinden biri olan Yağlama, özellikle ailelerin ve dostların bir araya geldiği kalabalık sofralarda paylaşılan bir şenlik yemeğidir.">
+                                Tarihçesi
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pöç -->
+                <div class="food-card">
+                    <div class="food-img-wrapper">
+                        <img class="food-img" src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80" alt="Pöç" loading="lazy" />
+                    </div>
+                    <div class="food-info">
+                        <h3 class="food-title">Pöç</h3>
+                        <p class="food-desc">Sığır kuyruk sokumu etinin toprak güveçlerde, arpacık soğan ve baharatlarla saatlerce yavaş yavaş pişirilmesiyle yapılan saray yemeği.</p>
+                        <div class="food-action">
+                            <button class="food-btn food-btn-recipe" 
+                                    data-name="Pöç" 
+                                    data-image="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80" 
+                                    data-mode="recipe" 
+                                    data-content="Pöç etleri yıkanıp temizlendikten sonra kızgın tavada mühürlenir. Toprak güveç kabının tabanına arpacık soğanlar ve sarımsaklar yerleştirilir. Üzerine mühürlenmiş pöç etleri dizilir. Tuz, tane karabiber ve az miktarda su eklenerek güvecin kapağı kapatılır ve kenarları hamurla sıvanarak hava alması engellenir. Taş fırında veya kısık ateşte 10 saat pişmeye bırakılır. Lokum kıvamında servis edilir.">
+                                Tarifi Gör
+                            </button>
+                            <button class="food-btn food-btn-history" 
+                                    data-name="Pöç" 
+                                    data-image="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80" 
+                                    data-mode="history" 
+                                    data-content="Kayseri'ye özgü, tandır fırınlarında güveç kaplarında en az 10-12 saat odun ateşinde pişirilerek hazırlanan tarihi bir lezzettir. Etin kemikten kendiliğinden ayrılacak kadar yumuşaması amaçlanır.">
+                                Tarihçesi
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Detay ve Tarif Açılır Penceresi (Modal Overlay) -->
+            <div class="modal-overlay" id="gastronomy-modal">
+                <div class="modal-content">
+                    <button class="modal-close-btn" id="modal-close-btn" aria-label="Kapat">✕</button>
+                    <div class="modal-header-img">
+                        <img id="modal-img" src="" alt="Lezzet Görseli" />
+                    </div>
+                    <div class="modal-body">
+                        <span class="modal-tag" id="modal-tag">TARİF VEYA TARİHÇE</span>
+                        <h2 class="modal-title" id="modal-title">Yemek Adı</h2>
+                        <div class="modal-text-block" id="modal-content-text">
+                            Detaylı bilgiler buraya yüklenecektir.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Alt Bilgi Alanı (Footer) -->
+        <footer class="main-footer">
+            <div class="footer-container">
+                <!-- Hakkında Sütunu -->
+                <div class="footer-col footer-col-about">
+                    <h4>Kayseri Rehberi</h4>
+                    <p>Kayseri'nin binlerce yıllık tarihini, doğa harikası alanlarını ve damak çatlatan gastronomi kültürünü dünyaya tanıtmak amacıyla hazırlanmış modern şehir portalıdır.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-icon" aria-label="Facebook">📘</a>
+                        <a href="#" class="social-icon" aria-label="Instagram">📸</a>
+                        <a href="#" class="social-icon" aria-label="Twitter">🐦</a>
+                    </div>
+                </div>
+
+                <!-- Hızlı Bağlantılar -->
+                <div class="footer-col">
+                    <h4>Hızlı Menü</h4>
+                    <div class="footer-links">
+                        <a href="index.html">Ana Sayfa</a>
+                        <a href="gezilecek-yerler.html">Gezilecek Yerler</a>
+                        <a href="gastronomi.html">Gastronomi</a>
+                    </div>
+                </div>
+
+                <!-- İletişim Bilgileri -->
+                <div class="footer-col">
+                    <h4>İletişim & Konum</h4>
+                    <div class="footer-col-contact">
+                        <div class="contact-item">
+                            <span>📍</span> Kayseri Büyükşehir Belediyesi, Merkez/Kayseri
+                        </div>
+                        <div class="contact-item">
+                            <span>📞</span> +90 352 222 22 22
+                        </div>
+                        <div class="contact-item">
+                            <span>✉️</span> info@kayserisehirrehberi.com
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Alt Copyright -->
+            <div class="footer-bottom">
+                <p>&copy; 2026 - Kayseri Şehir Rehberi. Tüm Hakları Saklıdır. Vanilla CSS & JS ile geliştirilmiştir.</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Özel JavaScript Dosyamız -->
+    <script src="js/main.js"></script>
+</body>
+</html>

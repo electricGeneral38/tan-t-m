@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ana Sayfa - Kayseri Şehir Rehberi</title>
+    <meta name="description" content="Kayseri Şehir Rehberi ile Erciyes Dağı, Kapuzbaşı Şelaleleri, Kayseri Kalesi ve Kayseri'nin meşhur pastırma ve mantı lezzetlerini keşfedin." />
+    
+    <!-- Özel CSS Dosyamız (Vanilla CSS) -->
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+    <div class="site-wrapper">
+        <!-- Başlık ve Menü Alanı (Header & Navigation) -->
+        <header class="main-header">
+            <nav class="nav-container">
+                <div class="logo">
+                    <a href="index.html">
+                        <span class="logo-icon">🏔️</span>
+                        <span>Kayseri Şehir Rehberi</span>
+                    </a>
+                </div>
+                
+                <!-- Mobil Menü Butonu -->
+                <button class="mobile-menu-btn" aria-label="Menüyü Aç/Kapat">☰</button>
+
+                <!-- Menü Linkleri -->
+                <ul class="nav-links">
+                    <li>
+                        <a href="index.html" class="active">Ana Sayfa</a>
+                    </li>
+                    <li>
+                        <a href="gezilecek-yerler.html">Gezilecek Yerler</a>
+                    </li>
+                    <li>
+                        <a href="gastronomi.html">Gastronomi / Ne Yenir?</a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- Ana İçerik Alanı -->
+        <main role="main">
+            <!-- Karşılama Alanı (Hero Section) -->
+            <section class="hero-section">
+                <div class="hero-content">
+                    <span class="hero-subtitle">Kayseri'ye Hoş Geldiniz</span>
+                    <h1 class="hero-title">Erciyes'in Gölgesinde Tarih ve Lezzet Dolu Şehir</h1>
+                    <p class="hero-desc">6000 yılı aşan köklü geçmişi, büyüleyici doğal güzellikleri ve dünya çapında üne sahip gurme mutfağıyla Kayseri'yi keşfetmeye başlayın.</p>
+                    <a href="gezilecek-yerler.html" class="hero-btn">Keşfe Çık</a>
+                </div>
+            </section>
+
+            <!-- Şehrin Öne Çıkan Özellikleri (Highlights) -->
+            <section class="highlights-section">
+                <div class="section-title-wrapper">
+                    <span class="section-tag">Kayseri'yi Keşfedin</span>
+                    <h2 class="section-title">Şehrin Kimliği</h2>
+                </div>
+
+                <div class="highlights-grid">
+                    <!-- Tarih Kartı -->
+                    <div class="highlight-card">
+                        <div class="highlight-icon-wrapper">🏛️</div>
+                        <h3>Köklü Tarih</h3>
+                        <p>M.Ö. 4000 yıllarına uzanan tarihiyle Kültepe Kaniş-Karum'dan Roma, Selçuklu ve Osmanlı mimarisine uzanan zengin tarihi miras.</p>
+                    </div>
+
+                    <!-- Doğa Kartı -->
+                    <div class="highlight-card">
+                        <div class="highlight-icon-wrapper">🏔️</div>
+                        <h3>Muhteşem Doğa</h3>
+                        <p>Heybetli Erciyes Dağı'nda kış sporlarının keyfi, Aladağlar'daki Kapuzbaşı Şelaleleri ve Sultan Sazlığı Kuş Cenneti'nin eşsiz doğası.</p>
+                    </div>
+
+                    <!-- Gastronomi Kartı -->
+                    <div class="highlight-card">
+                        <div class="highlight-icon-wrapper">🍲</div>
+                        <h3>Zengin Gastronomi</h3>
+                        <p>Meşhur Kayseri Mantısı, çemenli Pastırması, leziz Yağlaması ve fırında saatlerce pişen Pöç kebabı ile benzersiz lezzet şöleni.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Hava Durumu Simülasyonu -->
+            <section class="weather-container">
+                <div class="weather-widget">
+                    <div class="weather-info">
+                        <h3>Canlı Hava Durumu Simülasyonu</h3>
+                        <p>Erciyes Dağı ve Kayseri şehir merkezindeki güncel iklim şartlarını dinamik olarak inceleyin.</p>
+                        <div class="weather-status-box">
+                            <div class="weather-temp" id="w-temp">15°C</div>
+                            <div class="weather-details">
+                                <div class="weather-condition" id="w-cond">Yükleniyor...</div>
+                                <div class="weather-meta" id="w-humidity">%45 Nem</div>
+                                <div class="weather-meta" id="w-wind">10 km/s Rüzgar</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="weather-display">
+                        <div class="weather-icon" id="w-icon">☀️</div>
+                        <p id="w-desc">Hava durumu verileri simüle ediliyor...</p>
+                        <button class="weather-btn" id="weather-refresh-btn">Durumu Güncelle</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Alt Bilgi Alanı (Footer) -->
+        <footer class="main-footer">
+            <div class="footer-container">
+                <!-- Hakkında Sütunu -->
+                <div class="footer-col footer-col-about">
+                    <h4>Kayseri Rehberi</h4>
+                    <p>Kayseri'nin binlerce yıllık tarihini, doğa harikası alanlarını ve damak çatlatan gastronomi kültürünü dünyaya tanıtmak amacıyla hazırlanmış modern şehir portalıdır.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-icon" aria-label="Facebook">📘</a>
+                        <a href="#" class="social-icon" aria-label="Instagram">📸</a>
+                        <a href="#" class="social-icon" aria-label="Twitter">🐦</a>
+                    </div>
+                </div>
+
+                <!-- Hızlı Bağlantılar -->
+                <div class="footer-col">
+                    <h4>Hızlı Menü</h4>
+                    <div class="footer-links">
+                        <a href="index.html">Ana Sayfa</a>
+                        <a href="gezilecek-yerler.html">Gezilecek Yerler</a>
+                        <a href="gastronomi.html">Gastronomi</a>
+                    </div>
+                </div>
+
+                <!-- İletişim Bilgileri -->
+                <div class="footer-col">
+                    <h4>İletişim & Konum</h4>
+                    <div class="footer-col-contact">
+                        <div class="contact-item">
+                            <span>📍</span> Kayseri Büyükşehir Belediyesi, Merkez/Kayseri
+                        </div>
+                        <div class="contact-item">
+                            <span>📞</span> +90 352 222 22 22
+                        </div>
+                        <div class="contact-item">
+                            <span>✉️</span> info@kayserisehirrehberi.com
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Alt Copyright -->
+            <div class="footer-bottom">
+                <p>&copy; 2026 - Kayseri Şehir Rehberi. Tüm Hakları Saklıdır. Vanilla CSS & JS ile geliştirilmiştir.</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Özel JavaScript Dosyamız -->
+    <script src="js/main.js"></script>
+</body>
+</html>

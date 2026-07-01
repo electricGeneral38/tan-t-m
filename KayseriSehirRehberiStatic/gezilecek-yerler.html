@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gezilecek Yerler - Kayseri Şehir Rehberi</title>
+    <meta name="description" content="Erciyes Dağı, Kapuzbaşı Şelaleleri, Kültepe ve Kayseri Kalesi gibi Kayseri'nin tarihi ve doğal zenginliklerini keşfedin." />
+    
+    <!-- Özel CSS Dosyamız (Vanilla CSS) -->
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+    <div class="site-wrapper">
+        <!-- Başlık ve Menü Alanı (Header & Navigation) -->
+        <header class="main-header">
+            <nav class="nav-container">
+                <div class="logo">
+                    <a href="index.html">
+                        <span class="logo-icon">🏔️</span>
+                        <span>Kayseri Şehir Rehberi</span>
+                    </a>
+                </div>
+                
+                <!-- Mobil Menü Butonu -->
+                <button class="mobile-menu-btn" aria-label="Menüyü Aç/Kapat">☰</button>
+
+                <!-- Menü Linkleri -->
+                <ul class="nav-links">
+                    <li>
+                        <a href="index.html">Ana Sayfa</a>
+                    </li>
+                    <li>
+                        <a href="gezilecek-yerler.html" class="active">Gezilecek Yerler</a>
+                    </li>
+                    <li>
+                        <a href="gastronomi.html">Gastronomi / Ne Yenir?</a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- Ana İçerik Alanı -->
+        <main role="main">
+            <!-- Başlık Bölümü -->
+            <section class="section-title-wrapper">
+                <span class="section-tag">Kayseri Gezi Rehberi</span>
+                <h1 class="section-title">Gezilecek Yerler</h1>
+            </section>
+
+            <!-- Filtreleme Butonları -->
+            <section class="filter-container">
+                <button class="filter-btn active" data-filter="all">Tüm Yerler</button>
+                <button class="filter-btn" data-filter="Tarihi">Tarihi Güzellikler</button>
+                <button class="filter-btn" data-filter="Dogal">Doğal Güzellikler</button>
+            </section>
+
+            <!-- Gezilecek Yerler Izgarası (Grid) -->
+            <section class="places-grid">
+                <!-- Erciyes Dağı -->
+                <div class="place-card" data-category="Dogal">
+                    <div class="place-img-wrapper">
+                        <img class="place-img" src="images/erciyes.jpg" alt="Erciyes Dağı" loading="lazy" />
+                        <span class="place-badge dogal">Doğal Güzellik</span>
+                    </div>
+                    <div class="place-info">
+                        <h3 class="place-title">Erciyes Dağı</h3>
+                        <p class="place-desc">Türkiye'nin en önemli kış turizmi merkezlerinden biri olan, sönmüş bir yanardağ ve Kayseri'nin simgesidir.</p>
+                        <div class="place-footer">
+                            <span class="place-footer-icon">📍</span>
+                            <span>Melikgazi, Kayseri</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kapuzbaşı Şelaleleri -->
+                <div class="place-card" data-category="Dogal">
+                    <div class="place-img-wrapper">
+                        <img class="place-img" src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80" alt="Kapuzbaşı Şelaleleri" loading="lazy" />
+                        <span class="place-badge dogal">Doğal Güzellik</span>
+                    </div>
+                    <div class="place-info">
+                        <h3 class="place-title">Kapuzbaşı Şelaleleri</h3>
+                        <p class="place-desc">Dünyanın en yüksek ikinci şelalesi olan, Aladağlar Milli Parkı içerisinde yer alan doğa harikası çağlayanlar.</p>
+                        <div class="place-footer">
+                            <span class="place-footer-icon">📍</span>
+                            <span>Yahyalı, Kayseri</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kültepe -->
+                <div class="place-card" data-category="Tarihi">
+                    <div class="place-img-wrapper">
+                        <img class="place-img" src="https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=800&q=80" alt="Kültepe (Kaniş/Karum)" loading="lazy" />
+                        <span class="place-badge tarihi">Tarihi Yer</span>
+                    </div>
+                    <div class="place-info">
+                        <h3 class="place-title">Kültepe (Kaniş/Karum)</h3>
+                        <p class="place-desc">Anadolu'daki en eski yazılı kil tabletlerin bulunduğu, 4000 yıllık geçmişe sahip dünya çapında bir arkeolojik ticaret merkezi.</p>
+                        <div class="place-footer">
+                            <span class="place-footer-icon">📍</span>
+                            <span>Kocasinan, Kayseri</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kayseri Kalesi -->
+                <div class="place-card" data-category="Tarihi">
+                    <div class="place-img-wrapper">
+                        <img class="place-img" src="https://images.unsplash.com/photo-1599827552599-eadf5fb3c75f?auto=format&fit=crop&w=800&q=80" alt="Kayseri Kalesi" loading="lazy" />
+                        <span class="place-badge tarihi">Tarihi Yer</span>
+                    </div>
+                    <div class="place-info">
+                        <h3 class="place-title">Kayseri Kalesi</h3>
+                        <p class="place-desc">Roma döneminde inşa edilen, Selçuklu ve Osmanlı dönemlerinde genişletilerek şehrin merkezinde heybetle yükselen tarihi kale.</p>
+                        <div class="place-footer">
+                            <span class="place-footer-icon">📍</span>
+                            <span>Cumhuriyet Meydanı, Kayseri</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarihi Kazancılar Çarşısı -->
+                <div class="place-card" data-category="Tarihi">
+                    <div class="place-img-wrapper">
+                        <img class="place-img" src="https://images.unsplash.com/photo-1601918774946-25832a4be0d6?auto=format&fit=crop&w=800&q=80" alt="Tarihi Kazancılar Çarşısı" loading="lazy" />
+                        <span class="place-badge tarihi">Tarihi Yer</span>
+                    </div>
+                    <div class="place-info">
+                        <h3 class="place-title">Tarihi Kazancılar Çarşısı</h3>
+                        <p class="place-desc">Kayseri'nin geleneksel el sanatlarının, sarraflarının ve ticaretinin yüzyıllardır canlı kaldığı tarihi kapalı çarşı.</p>
+                        <div class="place-footer">
+                            <span class="place-footer-icon">📍</span>
+                            <span>Melikgazi, Kayseri</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Alt Bilgi Alanı (Footer) -->
+        <footer class="main-footer">
+            <div class="footer-container">
+                <!-- Hakkında Sütunu -->
+                <div class="footer-col footer-col-about">
+                    <h4>Kayseri Rehberi</h4>
+                    <p>Kayseri'nin binlerce yıllık tarihini, doğa harikası alanlarını ve damak çatlatan gastronomi kültürünü dünyaya tanıtmak amacıyla hazırlanmış modern şehir portalıdır.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-icon" aria-label="Facebook">📘</a>
+                        <a href="#" class="social-icon" aria-label="Instagram">📸</a>
+                        <a href="#" class="social-icon" aria-label="Twitter">🐦</a>
+                    </div>
+                </div>
+
+                <!-- Hızlı Bağlantılar -->
+                <div class="footer-col">
+                    <h4>Hızlı Menü</h4>
+                    <div class="footer-links">
+                        <a href="index.html">Ana Sayfa</a>
+                        <a href="gezilecek-yerler.html">Gezilecek Yerler</a>
+                        <a href="gastronomi.html">Gastronomi</a>
+                    </div>
+                </div>
+
+                <!-- İletişim Bilgileri -->
+                <div class="footer-col">
+                    <h4>İletişim & Konum</h4>
+                    <div class="footer-col-contact">
+                        <div class="contact-item">
+                            <span>📍</span> Kayseri Büyükşehir Belediyesi, Merkez/Kayseri
+                        </div>
+                        <div class="contact-item">
+                            <span>📞</span> +90 352 222 22 22
+                        </div>
+                        <div class="contact-item">
+                            <span>✉️</span> info@kayserisehirrehberi.com
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Alt Copyright -->
+            <div class="footer-bottom">
+                <p>&copy; 2026 - Kayseri Şehir Rehberi. Tüm Hakları Saklıdır. Vanilla CSS & JS ile geliştirilmiştir.</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Özel JavaScript Dosyamız -->
+    <script src="js/main.js"></script>
+</body>
+</html>
